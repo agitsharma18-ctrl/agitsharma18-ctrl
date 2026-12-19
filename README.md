@@ -93,13 +93,23 @@ console.log("Welcome to my GitHub!");
 
 ## 🚀 Featured Projects
 
-<div align="center">
+## 🚀 Featured Projects
 
-<a href="https://github.com/agitsharma18-ctrl?tab=repositories">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=agitsharma18-ctrl&repo=agitsharma18-ctrl&theme=tokyonight&hide_border=true" />
-</a>
+### 💰 Student Expense Tracker
 
-</div>
+A responsive expense management app built for students to manage their money smartly.
+
+**Features**
+- Monthly budget tracking
+- Add and delete expenses
+- Category-wise spending analytics
+- Six-month spending history chart
+- Automatic data saving with LocalStorage
+- Responsive mobile and PC design
+
+**Tech Stack:** HTML | CSS | JavaScript
+
+[🚀 LIVE DEMO](https://agitsharma18-ctrl.github.io/ajit-developer-portfolio/student-expense-tracker/) 
 
 🔨 More exciting projects coming soon!
 
